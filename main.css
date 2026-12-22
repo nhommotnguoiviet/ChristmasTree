@@ -4,7 +4,7 @@
 
 body {
     background: #122C34;
-    color: white;
+    color: #E2EFDE;
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     font-size: min(18px);
@@ -19,7 +19,7 @@ body {
 }
 
 #tree.placing {
-    outline: 3px dashed gold;
+    outline: 3px dashed #F4B266;
 }
  
 #treeImage {
@@ -48,6 +48,13 @@ body {
     color: inherit;
 }
 
+#writeBox {
+    border-radius: 18px;
+    text-align: left;
+    max-width: 600px;
+    background-color: #FCFFEB;
+}
+
 #picker {
     display: flex;
     flex-wrap: wrap;
@@ -70,6 +77,50 @@ body {
 }
 
 #picker input:checked + img {
-    border-color: green;
-    background: #e5f3e9;
+    border-color: #B09398;
+    background: #E8E5DA;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+label {
+    font-weight: bold;
+}
+
+.note {
+    font-size: 12px;
+}
+
+#nameInput {
+    border-radius: 8px;
+    border-color: #EDCBB1;
+    border-width: 2px;
+    width: 400px;
+    min-height: 36px;
+}
+
+#messageInput {
+    border-radius: 8px;
+    border-color: #EDCBB1;
+    border-width: 2px;
+    width: 400px;
+    min-width: 400px;
+    max-width: 400px;
+    min-height: 36px;
+}
+
+button {
+    text-align: center;
+    justify-content: center;
+    border-radius: 16px;
+    border-width: 1px;
+    min-width: 80px;
+    height: 36px;
+}
+
+#readBox {
+    border-radius: 8px;
 }
