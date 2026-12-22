@@ -1,5 +1,7 @@
 this is a christmas tree made for Advent Day 7 of Hack Club
 
+you can check it out here: https://nhommotnguoiviet.github.io/ChristmasTree/
+
 for this project, I used Supabase as the database instead of Firebase (due to age restrictions + parental controls in my region)
 
 its a cool tree that friends can use to add messages to and use to read messages with
